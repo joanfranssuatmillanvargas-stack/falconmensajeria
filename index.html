@@ -1,580 +1,220 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Falcón Mensajería Femenina | Entregas que Empoderan</title>
-  <meta name="description" content="Mensajería rápida y con propósito en Bucaramanga, operada por mujeres. Domicilios express, pago contraentrega, mensajería empresarial y más." />
-
+  <meta name="description"
+    content="La primera red logística liderada por mujeres en Bucaramanga. Domicilios express, pago contraentrega, mensajería empresarial y más." />
+  <link rel="icon" type="image/png" href="imagenes/imagenfalcon.png" />
   <link rel="stylesheet" href="falcon-styles.css" />
-
-  <style>
-    .icon-sm  { width: 20px; height: 20px; display: inline-block; flex-shrink: 0; }
-    .icon-md  { width: 28px; height: 28px; display: inline-block; flex-shrink: 0; }
-    .icon-lg  { width: 36px; height: 36px; display: inline-block; flex-shrink: 0; }
-    .card-icon svg, .service-icon svg, .horario-icon svg, .icon-circle svg { display: block; }
-    .hero-badge { gap: 0.6rem; display: inline-flex; align-items: center; }
-    .pago-circle.text-badge { font-size: 0.78rem; font-weight: 900; letter-spacing: 0.03em; }
-    .cotizacion-form .btn-primary { width: 100%; padding: 1rem; font-size: 1rem; margin-top: 0.5rem; }
-    .unete-form-wrap .btn-primary  { width: 100%; padding: 1rem; font-size: 1rem; }
-  </style>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
 </head>
 
 <body>
 
-<!-- ═══════════════════════════════════════════
+  <!-- ═══════════════════════════════════════════
      NAVBAR
 ════════════════════════════════════════════ -->
-<nav class="navbar">
-  <div class="navbar-logo">
-    <img src="imagenes/imagenfalcon.jpeg" onerror="this.style.display='none'" alt="Falcón Logo" />
-    <span class="navbar-logo-text">Falcón <span>Mensajería</span></span>
-  </div>
-  <ul class="navbar-links">
-    <li><a href="#nosotras">Nosotras</a></li>
-    <li><a href="#servicios">Servicios</a></li>
-    <li><a href="#clientes">Clientes</a></li>
-    <li><a href="#cobertura">Cobertura</a></li>
-    <li><a href="#cotizacion" class="navbar-cta">Cotizar</a></li>
-  </ul>
-</nav>
+  <nav class="navbar">
+    <div class="navbar-logo">
+      <img src="imagenes/imagenfalcon.png" onerror="this.style.display='none'" alt="Falcón Logo" />
+      <span class="navbar-logo-text">Falcón <span>Mensajería</span></span>
+    </div>
+    <ul class="navbar-links">
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#historia">Historia</a></li>
+      <li><a href="#talento">Talento</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#cotizacion" class="navbar-cta">Contacto</a></li>
+    </ul>
+  </nav>
 
 
-<!-- ═══════════════════════════════════════════
-     HERO
+  <!-- ═══════════════════════════════════════════
+     1. HERO — Mensaje principal + CTA
 ════════════════════════════════════════════ -->
-<section class="hero">
-  <div class="hero-grid-bg"></div>
-  <div class="hero-content animate-up">
+  <section class="hero" id="inicio">
 
-    <div class="hero-badge">
-      <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="#a3ff33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
-      </svg>
-      Mensajería Femenina · Bucaramanga
-    </div>
+    <!-- Columna izquierda: texto -->
+    <div class="hero-left animate-up">
 
-    <img class="hero-logo" src="imagenes/imagenfalcon.jpeg" onerror="this.style.display='none'" alt="Falcón Mensajería Logo" />
-
-    <h1>Falcón <span>Mensajería</span></h1>
-    <p class="hero-tagline">Entregas que Empoderan</p>
-    <p class="hero-desc">
-      Somos la primera red de mensajería femenina en Bucaramanga.
-      Mensajería rápida y con propósito, operada por mujeres que rompen estereotipos.
-    </p>
-
-    <div class="hero-btns">
-      <a href="#cotizacion" class="btn-primary">Cotizar envío</a>
-      <a href="#servicios" class="btn-outline">Ver servicios</a>
-    </div>
-  </div>
-</section>
-
-
-<!-- ═══════════════════════════════════════════
-     SOBRE NOSOTRAS
-════════════════════════════════════════════ -->
-<section class="nosotras" id="nosotras">
-  <div class="container">
-    <div class="nosotras-text">
-      <h2 class="section-title">Sobre <span>Nosotras</span></h2>
-      <div class="divider"></div>
-    </div>
-
-    <div class="nosotras-cards">
-
-      <div class="card">
-        <div class="card-icon">
-          <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="#f4258c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/>
-            <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/>
-            <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/>
-            <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/>
-          </svg>
-        </div>
-        <h3>Misión</h3>
-        <p>Servicio de mensajería confiable y con enfoque social, liderado por mujeres que fortalecen su autonomía e impactan positivamente la comunidad bumanguesa.</p>
+      <div class="hero-eyebrow">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z" />
+          <circle cx="12" cy="10" r="3" />
+        </svg>
+        Logística con Propósito · Bucaramanga
       </div>
 
-      <div class="card">
-        <div class="card-icon">
-          <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="#f4258c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/>
-            <circle cx="12" cy="12" r="3"/>
-          </svg>
-        </div>
-        <h3>Visión</h3>
-        <p>Para 2027, ser la red de mensajería femenina más influyente en Santander por nuestro compromiso social, excelencia y empoderamiento económico.</p>
+      <h1 class="hero-headline">
+        Confianza que se mueve <em>entre manos expertas.</em>
+      </h1>
+
+      <p class="hero-sub">
+        Somos la primera red logística liderada por mujeres.
+        Conectamos negocios y personas con la delicadeza,
+        puntualidad y seguridad que solo Falcón puede ofrecer.
+      </p>
+
+      <div class="hero-btns">
+        <a href="#cotizacion" class="btn-primary">Cotizar Envío</a>
+        <a href="#talento" class="btn-outline-pink">Únete al Equipo</a>
       </div>
 
-      <div class="card">
-        <div class="card-icon">
-          <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="#f4258c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
-          </svg>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <strong>5k+</strong>
+          <span>Entregas al mes</span>
         </div>
-        <h3>Propósito</h3>
-        <p>En Falcón no solo entregamos paquetes... entregamos futuro. Somos mujeres comprometidas, valientes y altamente responsables que transforman cada entrega.</p>
+        <div class="hero-stat">
+          <strong>100%</strong>
+          <span>Equipo femenino</span>
+        </div>
+        <div class="hero-stat">
+          <strong>4.9</strong>
+          <span>Rating clientes</span>
+        </div>
       </div>
 
     </div>
 
-    <div style="margin-top: 4rem; text-align: center;">
-      <h2 class="section-title" style="margin-bottom: 0.5rem;">Somos tu <span>mejor elección</span></h2>
-      <div class="divider"></div>
+    <!-- Columna derecha: imagen/ilustración -->
+    <div class="hero-image-col">
+      <img src="imagenes/imagenfalcon.png" onerror="this.style.display='none'" alt="Mensajera Falcón" />
     </div>
 
-    <div class="nosotras-cards" style="margin-top: 0;">
+  </section>
 
-      <div class="card">
-        <div class="card-icon">
-          <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="#f4258c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-          </svg>
-        </div>
-        <h3>Fuerza Femenina</h3>
-        <p>Somos mujeres comprometidas, valientes y altamente responsables que operan con disciplina y cariño en cada entrega.</p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon">
-          <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="#f4258c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M16.5 9.4 7.55 4.24"/>
-            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
-            <polyline points="3.29 7 12 12 20.71 7"/>
-            <line x1="12" y1="22" x2="12" y2="12"/>
-          </svg>
-        </div>
-        <h3>Entregas con Propósito</h3>
-        <p>Cada entrega aporta al bienestar y crecimiento de una mujer trabajadora. Tu pedido impulsa una cadena de empoderamiento.</p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon">
-          <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="#f4258c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="9 11 12 14 22 4"/>
-            <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
-          </svg>
-        </div>
-        <h3>Puntualidad y Seguridad</h3>
-        <p>Operamos con protocolos claros de trazabilidad y atención al cliente. Tu paquete llega seguro y a tiempo, siempre.</p>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-
-<!-- ═══════════════════════════════════════════
-     SERVICIOS
-════════════════════════════════════════════ -->
-<section class="servicios" id="servicios">
-  <div class="container">
-    <div class="servicios-text">
-      <h2 class="section-title">Servicios <span>Especializados</span></h2>
-      <div class="divider"></div>
-      <p style="color:#6b4a5e; max-width:520px; margin:0 auto;">Soluciones a medida para personas y empresas que exigen rapidez, cuidado y confianza.</p>
-    </div>
-
-    <div class="servicios-grid">
-
-      <div class="service-item">
-        <div class="service-icon">
-          <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2" y="5" width="20" height="14" rx="2"/>
-            <line x1="2" y1="10" x2="22" y2="10"/>
-            <circle cx="17" cy="15" r="1" fill="currentColor"/>
-          </svg>
-        </div>
-        <h4>Pago Contraentrega</h4>
-        <p>Cobramos por ti. Seguridad garantizada en la gestión de tus recaudos y entregas inmediatas.</p>
-      </div>
-
-      <div class="service-item">
-        <div class="service-icon">
-          <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="20 12 20 22 4 22 4 12"/>
-            <rect x="2" y="7" width="20" height="5"/>
-            <line x1="12" y1="22" x2="12" y2="7"/>
-            <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/>
-            <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/>
-          </svg>
-        </div>
-        <h4>Regalos &amp; Detalles</h4>
-        <p>Entrega de detalles, regalos, paquetes y documentos con el cuidado y delicadeza que merecen.</p>
-      </div>
-
-      <div class="service-item">
-        <div class="service-icon">
-          <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
-          </svg>
-        </div>
-        <h4>Domicilios Express</h4>
-        <p>¿Lo necesitas ya? Nuestras Falcons hacen domicilios express para negocios locales en tiempo récord.</p>
-      </div>
-
-      <div class="service-item">
-        <div class="service-icon">
-          <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="3" y="3" width="18" height="18" rx="2"/>
-            <path d="M3 9h18"/>
-            <path d="M9 21V9"/>
-          </svg>
-        </div>
-        <h4>Mensajería Empresarial</h4>
-        <p>Optimización logística para tu empresa. Gestión de documentos y envíos corporativos con trazabilidad.</p>
-      </div>
-
-      <div class="service-item">
-        <div class="service-icon">
-          <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
-            <circle cx="12" cy="7" r="4"/>
-          </svg>
-        </div>
-        <h4>Mensajeras Fijas</h4>
-        <p>Servicio de mensajeras fijas por días o temporadas. Ideal para picos de temporada y eventos especiales.</p>
-      </div>
-
-      <div class="service-item">
-        <div class="service-icon">
-          <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="1 4 1 10 7 10"/>
-            <polyline points="23 20 23 14 17 14"/>
-            <path d="M20.49 9A9 9 0 0 0 5.64 5.64L1 10m22 4-4.64 4.36A9 9 0 0 1 3.51 15"/>
-          </svg>
-        </div>
-        <h4>Devoluciones</h4>
-        <p>Logística de devoluciones o intercambios eficiente. Retornamos tus productos de forma rápida y organizada.</p>
-      </div>
-
-      <div class="service-item">
-        <div class="service-icon">
-          <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
-            <line x1="16" y1="2" x2="16" y2="6"/>
-            <line x1="8" y1="2" x2="8" y2="6"/>
-            <line x1="3" y1="10" x2="21" y2="10"/>
-            <polyline points="9 16 11 18 15 14"/>
-          </svg>
-        </div>
-        <h4>Entregas Programadas</h4>
-        <p>Organiza tu semana. Agenda tus recogidas y entregas con antelación y olvídate de las prisas del día a día.</p>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-
-<!-- ═══════════════════════════════════════════
-     HORARIOS STRIP
-════════════════════════════════════════════ -->
-<div class="horarios-strip">
-  <div class="container">
-    <div class="horarios-inner">
-
-      <div class="horario-item">
-        <div class="horario-icon">
-          <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="#a3ff33" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
-            <line x1="16" y1="2" x2="16" y2="6"/>
-            <line x1="8" y1="2" x2="8" y2="6"/>
-            <line x1="3" y1="10" x2="21" y2="10"/>
-          </svg>
-        </div>
-        <div>
-          <strong>Lunes – Sábado</strong>
-          <span>6:00 AM – 6:00 PM</span>
-        </div>
-      </div>
-
-      <div style="width:1px; height:50px; background:rgba(255,255,255,0.15);"></div>
-
-      <div class="horario-item">
-        <div class="horario-icon">
-          <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="#a3ff33" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="5"/>
-            <line x1="12" y1="1" x2="12" y2="3"/>
-            <line x1="12" y1="21" x2="12" y2="23"/>
-            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
-            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
-            <line x1="1" y1="12" x2="3" y2="12"/>
-            <line x1="21" y1="12" x2="23" y2="12"/>
-            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
-            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
-          </svg>
-        </div>
-        <div>
-          <strong>Domingos y Festivos</strong>
-          <span>8:00 AM – 12:00 PM</span>
-        </div>
-      </div>
-
-      <div style="width:1px; height:50px; background:rgba(255,255,255,0.15);"></div>
-
-      <div class="horario-item">
-        <div class="horario-icon">
-          <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="#a3ff33" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/>
-            <circle cx="12" cy="10" r="3"/>
-          </svg>
-        </div>
-        <div>
-          <strong>Cobertura</strong>
-          <span>Bucaramanga y Área Metropolitana</span>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</div>
-
-
-<!-- ═══════════════════════════════════════════
-     CLIENTES
-════════════════════════════════════════════ -->
-<section class="clientes" id="clientes">
-  <div class="container">
-    <div class="clientes-text">
-      <h2 class="section-title">Ellos <span>confían</span> en nosotras</h2>
-      <div class="divider"></div>
-    </div>
-    <div class="clientes-logos">
-      <div class="logo-badge">Jarri's</div>
-      <div class="logo-badge">Sweet Break</div>
-      <div class="logo-badge">Mica</div>
-      <div class="logo-badge">Smile Detalles</div>
-      <div class="logo-badge">BITE</div>
-      <div class="logo-badge">Catador Restaurante</div>
-      <div class="logo-badge">Go Print</div>
-      <div class="logo-badge">La Velastería</div>
-      <div class="logo-badge">C Paint</div>
-    </div>
-  </div>
-</section>
-
-
-<!-- ═══════════════════════════════════════════
-     COBERTURA
-════════════════════════════════════════════ -->
-<section class="cobertura" id="cobertura">
-  <div class="container">
-    <h2 class="section-title">Nuestra <span>Cobertura</span></h2>
-    <div class="divider" style="background: linear-gradient(90deg, #a3ff33, #f4258c);"></div>
-    <p style="color:rgba(255,255,255,0.7); max-width:480px; margin: 0 auto 1rem;">
-      Operamos en el Área Metropolitana de Bucaramanga. Consulta términos y condiciones para zonas especiales.
-    </p>
-    <div class="cobertura-zones">
-      <span class="zone-tag">Bucaramanga</span>
-      <span class="zone-tag">Floridablanca</span>
-      <span class="zone-tag">Piedecuesta</span>
-      <span class="zone-tag">Girón</span>
-    </div>
-  </div>
-</section>
-
-
-<!-- ═══════════════════════════════════════════
-     ESTRATEGIAS / BENEFICIOS
-════════════════════════════════════════════ -->
-<section class="estrategias">
-  <div class="container">
-    <div class="estrategias-text">
-      <h2 class="section-title">Beneficios <span>Exclusivos</span></h2>
-      <div class="divider"></div>
-      <p style="color:#6b4a5e; max-width:480px; margin: 0 auto;">Estrategias pensadas para fidelizar a nuestros clientes y recompensar su confianza.</p>
-    </div>
-    <div class="estrategias-grid">
-
-      <div class="estrategia-card">
-        <div style="display:flex; align-items:flex-start; gap:0.75rem;">
-          <svg style="flex-shrink:0; margin-top:2px;" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f4258c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
-          </svg>
-          <p><strong>20% de descuento</strong> en el décimo servicio para clientes fieles.</p>
-        </div>
-      </div>
-
-      <div class="estrategia-card">
-        <div style="display:flex; align-items:flex-start; gap:0.75rem;">
-          <svg style="flex-shrink:0; margin-top:2px;" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f4258c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <line x1="12" y1="2" x2="12" y2="7"/>
-            <path d="M5 10a7 7 0 0 0 14 0"/>
-            <line x1="4" y1="21" x2="20" y2="21"/>
-          </svg>
-          <p><strong>Componente ambiental:</strong> por cada cliente nuevo, plantamos un árbol.</p>
-        </div>
-      </div>
-
-      <div class="estrategia-card">
-        <div style="display:flex; align-items:flex-start; gap:0.75rem;">
-          <svg style="flex-shrink:0; margin-top:2px;" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f4258c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="10"/>
-            <polyline points="12 6 12 12 16 14"/>
-          </svg>
-          <p><strong>Servicios en la misma ruta</strong> con descuento especial en envíos múltiples.</p>
-        </div>
-      </div>
-
-      <div class="estrategia-card">
-        <div style="display:flex; align-items:flex-start; gap:0.75rem;">
-          <svg style="flex-shrink:0; margin-top:2px;" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f4258c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
-            <line x1="16" y1="2" x2="16" y2="6"/>
-            <line x1="8" y1="2" x2="8" y2="6"/>
-            <line x1="3" y1="10" x2="21" y2="10"/>
-          </svg>
-          <p><strong>Días especiales con bono:</strong> promociones en Amor y Amistad, Día de la Madre y más.</p>
-        </div>
-      </div>
-
-      <div class="estrategia-card">
-        <div style="display:flex; align-items:flex-start; gap:0.75rem;">
-          <svg style="flex-shrink:0; margin-top:2px;" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f4258c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.99 12 19.79 19.79 0 0 1 1.93 3.37 2 2 0 0 1 3.91 1.21h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
-          </svg>
-          <p><strong>Marketing bidireccional:</strong> te promocionamos entre nuestra comunidad de clientes.</p>
-        </div>
-      </div>
-
-      <div class="estrategia-card">
-        <div style="display:flex; align-items:flex-start; gap:0.75rem;">
-          <svg style="flex-shrink:0; margin-top:2px;" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f4258c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2" y="5" width="20" height="14" rx="2"/>
-            <line x1="2" y1="10" x2="22" y2="10"/>
-          </svg>
-          <p><strong>Pagos contraentrega</strong> gestionados de forma segura con transferencia inmediata.</p>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-
-<!-- ═══════════════════════════════════════════
+  <!-- ═══════════════════════════════════════════
      COTIZACIÓN
 ════════════════════════════════════════════ -->
-<section class="cotizacion" id="cotizacion">
-  <div class="container">
-    <div class="cotizacion-box">
+  <section class="cotizacion" id="cotizacion">
+    <div class="container">
+      <div class="cotizacion-box">
 
-      <!-- Panel izquierdo: info de contacto -->
-      <div class="cotizacion-left">
-        <h2>Calcula tu envío</h2>
-        <p>Completa los datos y una de nuestras Falcons se contactará de inmediato para confirmar la tarifa.</p>
+        <!-- Panel izquierdo: info de contacto -->
+        <div class="cotizacion-left">
+          <h2>Calcula tu envío</h2>
+          <p>Completa los datos y una de nuestras Falcons se contactará de inmediato para confirmar la tarifa.</p>
 
-        <div class="contact-info">
+          <div class="contact-info">
 
-          <div class="contact-row">
-            <div class="icon-circle">
-              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
-                <line x1="12" y1="18" x2="12.01" y2="18"/>
-              </svg>
+            <div class="contact-row">
+              <div class="icon-circle">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="5" y="2" width="14" height="20" rx="2" ry="2" />
+                  <line x1="12" y1="18" x2="12.01" y2="18" />
+                </svg>
+              </div>
+              <div>
+                <span class="label">Gerente</span>
+                <span>3054058984</span>
+              </div>
             </div>
-            <div>
-              <span class="label">Gerente</span>
-              <span>3054058984</span>
+
+            <div class="contact-row">
+              <div class="icon-circle">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.99 12 19.79 19.79 0 0 1 1.93 3.37 2 2 0 0 1 3.91 1.21h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+              </div>
+              <div>
+                <span class="label">Administrativo</span>
+                <span>3214567898</span>
+              </div>
             </div>
+
+            <div class="contact-row">
+              <div class="icon-circle">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                </svg>
+              </div>
+              <div>
+                <span class="label">Instagram &amp; TikTok</span>
+                <span>@mensajeria.femenina</span>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <div class="icon-circle">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div>
+                <span class="label">Ubicación</span>
+                <span>Bucaramanga, Santander</span>
+              </div>
+            </div>
+
           </div>
-
-          <div class="contact-row">
-            <div class="icon-circle">
-              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.99 12 19.79 19.79 0 0 1 1.93 3.37 2 2 0 0 1 3.91 1.21h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
-              </svg>
-            </div>
-            <div>
-              <span class="label">Administrativo</span>
-              <span>3214567898</span>
-            </div>
-          </div>
-
-          <div class="contact-row">
-            <div class="icon-circle">
-              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
-                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
-                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
-              </svg>
-            </div>
-            <div>
-              <span class="label">Instagram &amp; TikTok</span>
-              <span>@mensajeria.femenina</span>
-            </div>
-          </div>
-
-          <div class="contact-row">
-            <div class="icon-circle">
-              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/>
-                <circle cx="12" cy="10" r="3"/>
-              </svg>
-            </div>
-            <div>
-              <span class="label">Ubicación</span>
-              <span>Bucaramanga, Santander</span>
-            </div>
-          </div>
-
         </div>
-      </div>
 
-      <!-- Panel derecho -->
-      <div class="cotizacion-form">
-        <h3>Solicitar servicio</h3>
+        <!-- Panel derecho -->
+        <div class="cotizacion-form">
+          <h3>Solicitar servicio</h3>
 
-        <!--
+          <!---
         ════════════════════════════════════════
         FORMULARIO DE COTIZACIÓN — COMENTADO
         Descomentar cuando esté listo para activar
-        ════════════════════════════════════════
+        ════════════════════════════════════════-->
 
-        <div class="form-row">
-          <div class="form-group">
-            <label>Nombre</label>
-            <input type="text" placeholder="Tu nombre" />
+          <div class="form-row">
+            <div class="form-group">
+              <label>Nombre</label>
+              <input type="text" placeholder="Tu nombre" disabled />
+            </div>
+            <div class="form-group">
+              <label>WhatsApp</label>
+              <input type="tel" placeholder="3XX XXX XXXX" disabled />
+            </div>
           </div>
           <div class="form-group">
-            <label>WhatsApp</label>
-            <input type="tel" placeholder="3XX XXX XXXX" />
-          </div>
-        </div>
-        <div class="form-group">
-          <label>Dirección de Recogida</label>
-          <input type="text" placeholder="Calle / Carrera, barrio..." />
-        </div>
-        <div class="form-group">
-          <label>Dirección de Entrega</label>
-          <input type="text" placeholder="Destino final" />
-        </div>
-        <div class="form-row">
-          <div class="form-group">
-            <label>Tipo de servicio</label>
-            <select>
-              <option>Domicilio Express</option>
-              <option>Pago Contraentrega</option>
-              <option>Mensajería Empresarial</option>
-              <option>Regalos &amp; Detalles</option>
-              <option>Entrega Programada</option>
-              <option>Devolución</option>
-            </select>
+            <label>Dirección de Recogida</label>
+            <input type="text" placeholder="Calle / Carrera, barrio..." disabled />
           </div>
           <div class="form-group">
-            <label>Tipo de Paquete</label>
-            <select>
-              <option>Documentos</option>
-              <option>Paquete pequeño</option>
-              <option>Caja Mediana</option>
-              <option>Alimentos</option>
-              <option>Regalo</option>
-            </select>
+            <label>Dirección de Entrega</label>
+            <input type="text" placeholder="Destino final" disabled />
           </div>
-        </div>
-        <button class="btn-primary" onclick="
+          <div class="form-row">
+            <div class="form-group">
+              <label>Tipo de servicio</label>
+              <select disabled>
+                <option>Domicilio Express</option>
+                <option>Pago Contraentrega</option>
+                <option>Mensajería Empresarial</option>
+                <option>Regalos &amp; Detalles</option>
+                <option>Entrega Programada</option>
+                <option>Devolución</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Tipo de Paquete</label>
+              <select disabled>
+                <option>Documentos</option>
+                <option>Paquete pequeño</option>
+                <option>Caja Mediana</option>
+                <option>Alimentos</option>
+                <option>Regalo</option>
+              </select>
+            </div>
+          </div>
+          <button class="btn-primary" onclick="
           var nombre = document.querySelectorAll('.cotizacion-form input')[0].value || 'Cliente';
           var recogida = document.querySelectorAll('.cotizacion-form input')[2].value || 'No especificada';
           var entrega = document.querySelectorAll('.cotizacion-form input')[3].value || 'No especificada';
@@ -583,252 +223,993 @@
           var msg = 'Hola Falcón! Solicito un servicio:%0A%0A Nombre: ' + encodeURIComponent(nombre) + '%0A Servicio: ' + encodeURIComponent(servicio) + '%0A Paquete: ' + encodeURIComponent(paquete) + '%0A Recogida: ' + encodeURIComponent(recogida) + '%0A Entrega: ' + encodeURIComponent(entrega);
           window.open('https://wa.me/573054058984?text=' + msg, '_blank');
         ">
-          Enviar por WhatsApp
-        </button>
-        -->
+            Enviar por WhatsApp
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
 
-        <!-- CTA directo mientras el formulario está desactivado -->
-        <p style="color:#6b4a5e; margin-bottom:1.5rem; font-size:0.95rem; line-height:1.7;">
-          Escríbenos directamente por WhatsApp y una de nuestras Falcons te confirmará la tarifa de inmediato.
-        </p>
-        <a href="https://wa.me/573054058984?text=Hola%20Falc%C3%B3n!%20Quiero%20cotizar%20un%20env%C3%ADo."
-           target="_blank" rel="noopener noreferrer" class="btn-primary"
-           style="display:inline-flex; align-items:center; gap:0.6rem; text-decoration:none;">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
-          </svg>
-          Escribir por WhatsApp
-        </a>
+
+  <!-- ═══════════════════════════════════════════
+     2. MÉTODOS DE PAGO
+════════════════════════════════════════════ -->
+  <section class="pagos" id="pagos">
+    <div class="container">
+      <h3>ACEPTAMOS TODOS LOS MEDIOS DE PAGO</h3>
+      <div class="pagos-items">
+
+        <div class="pago-badge">
+          <div class="pago-circle text-badge" style="background:#8b2fc9; color:#fff;">Nequi</div>
+          <span>Transferencia</span>
+        </div>
+
+        <div class="pago-badge">
+          <div class="pago-circle text-badge" style="background:#003da5; color:#fff;">PSE</div>
+          <span>Débito</span>
+        </div>
+
+        <div class="pago-badge">
+          <div class="pago-circle text-badge" style="background:#e31837; color:#fff;">Daviplata</div>
+          <span>Billetera</span>
+        </div>
+
+        <div class="pago-badge">
+          <div class="pago-circle">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1a0a10" stroke-width="1.7"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="5" width="20" height="14" rx="2" />
+              <line x1="2" y1="10" x2="22" y2="10" />
+            </svg>
+          </div>
+          <span>Tarjeta</span>
+        </div>
+
+        <div class="pago-badge">
+          <div class="pago-circle">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1a0a10" stroke-width="1.7"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="12" y1="1" x2="12" y2="23" />
+              <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+            </svg>
+          </div>
+          <span>Efectivo</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+     3. FRASE DESTACADA (banner)
+════════════════════════════════════════════ -->
+  <div class="frase-banner">
+    <blockquote>
+      "Cada entrega aporta al bienestar y crecimiento de una mujer trabajadora"
+    </blockquote>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════════
+     4. SERVICIOS ESPECIALIZADOS
+════════════════════════════════════════════ -->
+  <section class="servicios" id="servicios">
+    <div class="container">
+      <div class="servicios-text">
+        <h2 class="section-title">Servicios <span>Especializados</span></h2>
+        <div class="divider"></div>
+        <p>Soluciones a medida para personas y empresas que exigen rapidez, cuidado y confianza.</p>
+      </div>
+
+      <div class="servicios-grid">
+
+        <div class="service-item">
+          <div class="service-icon">
+            <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="5" width="20" height="14" rx="2" />
+              <line x1="2" y1="10" x2="22" y2="10" />
+              <circle cx="17" cy="15" r="1" fill="currentColor" />
+            </svg>
+          </div>
+          <h4>Pago Contraentrega</h4>
+          <p>Cobramos por ti. Seguridad garantizada en la gestión de tus recaudos y entregas inmediatas.</p>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon">
+            <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 12 20 22 4 22 4 12" />
+              <rect x="2" y="7" width="20" height="5" />
+              <line x1="12" y1="22" x2="12" y2="7" />
+              <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z" />
+              <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z" />
+            </svg>
+          </div>
+          <h4>Regalos &amp; Detalles</h4>
+          <p>Entrega de detalles, regalos, paquetes y documentos con el cuidado y delicadeza que merecen.</p>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon">
+            <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+            </svg>
+          </div>
+          <h4>Domicilios Express</h4>
+          <p>¿Lo necesitas ya? Nuestras Falcons hacen domicilios express para negocios locales en tiempo récord.</p>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon">
+            <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="2" />
+              <path d="M3 9h18" />
+              <path d="M9 21V9" />
+            </svg>
+          </div>
+          <h4>Mensajería Empresarial</h4>
+          <p>Optimización logística para tu empresa. Gestión de documentos y envíos corporativos con trazabilidad.</p>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon">
+            <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+              <circle cx="12" cy="7" r="4" />
+            </svg>
+          </div>
+          <h4>Mensajeras Fijas</h4>
+          <p>Servicio de mensajeras fijas por días o temporadas. Ideal para picos de temporada y eventos especiales.</p>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon">
+            <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="1 4 1 10 7 10" />
+              <polyline points="23 20 23 14 17 14" />
+              <path d="M20.49 9A9 9 0 0 0 5.64 5.64L1 10m22 4-4.64 4.36A9 9 0 0 1 3.51 15" />
+            </svg>
+          </div>
+          <h4>Devoluciones</h4>
+          <p>Logística de devoluciones o intercambios eficiente. Retornamos tus productos de forma rápida y organizada.
+          </p>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon">
+            <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+              <line x1="16" y1="2" x2="16" y2="6" />
+              <line x1="8" y1="2" x2="8" y2="6" />
+              <line x1="3" y1="10" x2="21" y2="10" />
+              <polyline points="9 16 11 18 15 14" />
+            </svg>
+          </div>
+          <h4>Entregas Programadas</h4>
+          <p>Organiza tu semana. Agenda tus recogidas y entregas con antelación y olvídate de las prisas.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+     HORARIOS STRIP
+════════════════════════════════════════════ -->
+  <div class="horarios-strip">
+    <div class="container">
+      <div class="horarios-inner">
+        <div class="horario-item">
+          <div class="horario-icon">
+            <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="#a3ff33" stroke-width="1.7"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+              <line x1="16" y1="2" x2="16" y2="6" />
+              <line x1="8" y1="2" x2="8" y2="6" />
+              <line x1="3" y1="10" x2="21" y2="10" />
+            </svg>
+          </div>
+          <div><strong>Lunes – Sábado</strong><span>6:00 AM – 6:00 PM</span></div>
+        </div>
+        <div style="width:1px;height:44px;background:rgba(255,255,255,0.12);"></div>
+        <div class="horario-item">
+          <div class="horario-icon">
+            <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="#a3ff33" stroke-width="1.7"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5" />
+              <line x1="12" y1="1" x2="12" y2="3" />
+              <line x1="12" y1="21" x2="12" y2="23" />
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+              <line x1="1" y1="12" x2="3" y2="12" />
+              <line x1="21" y1="12" x2="23" y2="12" />
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+            </svg>
+          </div>
+          <div><strong>Domingos y Festivos</strong><span>8:00 AM – 12:00 PM</span></div>
+        </div>
+        <div style="width:1px;height:44px;background:rgba(255,255,255,0.12);"></div>
+        <div class="horario-item">
+          <div class="horario-icon">
+            <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="#a3ff33" stroke-width="1.7"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+          </div>
+          <div><strong>Cobertura</strong><span>Bucaramanga y Área Metropolitana</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════════
+     5. COBERTURA + TARIFAS 2026
+════════════════════════════════════════════ -->
+  <section class="cobertura" id="cobertura">
+    <div class="container">
+      <h2 class="section-title light">Nuestra <span>Cobertura</span></h2>
+      <div class="divider"></div>
+      <p style="color:rgba(255,255,255,0.65); max-width:480px; margin:0 auto 1.5rem; font-size:0.95rem;">
+        Operamos en el Área Metropolitana de Bucaramanga. Consulta términos y condiciones para zonas especiales.
+      </p>
+      <div class="cobertura-zones">
+        <span class="zone-tag">Bucaramanga</span>
+        <span class="zone-tag">Floridablanca</span>
+        <span class="zone-tag">Piedecuesta</span>
+        <span class="zone-tag">Girón</span>
+      </div>
+
+      <!-- Tarifas Oficiales 2026 -->
+      <div class="tarifas-box">
+        <h4>Tarifas Oficiales 2026</h4>
+        <p>Precios vigentes para el área metropolitana de Bucaramanga. Aplican términos y condiciones.</p>
+        <div class="tarifas-grid">
+          <div class="tarifa-item">
+            <div class="t-label">Domicilio Express</div>
+            <div class="t-price">$$$$</div>
+            <div class="t-desc">Zona urbana · entrega en el día</div>
+          </div>
+          <div class="tarifa-item">
+            <div class="t-label">Pago Contraentrega</div>
+            <div class="t-price">$$$$</div>
+            <div class="t-desc">Incluye gestión de cobro</div>
+          </div>
+          <div class="tarifa-item">
+            <div class="t-label">Mensajería Empresarial</div>
+            <div class="t-price">Cotizar</div>
+            <div class="t-desc">Volumen, rutas y acuerdo comercial</div>
+          </div>
+          <div class="tarifa-item">
+            <div class="t-label">Entrega Programada</div>
+            <div class="t-price">$$$$</div>
+            <div class="t-desc">Agendada con ≥ 12h de anticipación</div>
+          </div>
+        </div>
+        <p class="tarifa-note">* Tarifas sujetas a variación según distancia, peso y temporada. Consulta condiciones
+          especiales.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+     6. NUESTRA HISTORIA
+════════════════════════════════════════════ -->
+  <section class="historia" id="historia">
+    <div class="container">
+      <div class="historia-inner">
+
+        <!-- Contenido -->
+        <div class="historia-content">
+          <h2 class="section-title light" style="margin-bottom:0.3rem;">Nuestra <span>Historia</span></h2>
+          <div class="divider left"></div>
+
+          <p class="historia-quote">
+            "No solo movemos paquetes,<br /><em>empoderamos destinos.</em>"
+          </p>
+
+          <p class="historia-text">
+            Falcón nació de la visión de nuestra fundadora, quien tras años en la industria logística
+            tradicional, identificó una brecha: la falta de oportunidades seguras y flexibles para
+            mujeres en el sector transporte.
+          </p>
+          <p class="historia-text">
+            Lo que comenzó como una pequeña flota local se ha transformado en un referente de
+            eficiencia. Nuestra historia es la de mujeres que deciden tomar el volante de sus vidas,
+            combinando profesionalismo extremo con la calidez humana que nos caracteriza.
+          </p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+     SOBRE NOSOTRAS — Misión · Visión · Propósito
+════════════════════════════════════════════ -->
+  <section class="nosotras" id="nosotras">
+    <div class="container">
+      <div class="nosotras-text">
+        <h2 class="section-title">Sobre <span>Nosotras</span></h2>
+        <div class="divider"></div>
+      </div>
+      <div class="nosotras-cards">
+
+        <div class="card">
+          <div class="card-icon">
+            <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="#f4258c" stroke-width="1.6"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z" />
+              <path
+                d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z" />
+            </svg>
+          </div>
+          <h3>Misión</h3>
+          <p>Servicio de mensajería confiable y con enfoque social, liderado por mujeres que fortalecen su autonomía e
+            impactan positivamente la comunidad bumanguesa.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">
+            <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="#f4258c" stroke-width="1.6"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
+              <circle cx="12" cy="12" r="3" />
+            </svg>
+          </div>
+          <h3>Visión</h3>
+          <p>Para 2027, ser la red de mensajería femenina más influyente en Santander por nuestro compromiso social,
+            excelencia y empoderamiento económico.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">
+            <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="#f4258c" stroke-width="1.6"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+            </svg>
+          </div>
+          <h3>Propósito</h3>
+          <p>En Falcón no solo entregamos paquetes... entregamos futuro. Somos mujeres comprometidas, valientes y
+            altamente responsables que transforman cada entrega.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+     7. ÚNETE A NUESTRA FAMILIA FALCON (Talento)
+════════════════════════════════════════════ -->
+  <section class="unete" id="talento">
+    <div class="container">
+      <div class="unete-inner">
+
+        <!-- Contenido izquierdo -->
+        <div class="unete-content">
+          <h2 class="section-title">Únete a nuestra <span>Familia Falcon</span></h2>
+          <div class="divider left"></div>
+
+          <p>
+            Nuestras mensajeras no son solo repartidoras; son estudiantes, amas de casa y
+            emprendedoras. En Falcón creamos un entorno de trabajo seguro, flexible y digno que les
+            permite crecer mientras mantienen el pulso de la ciudad.
+          </p>
+
+          <div class="unete-puntos">
+            <div class="unete-punto">
+              <div class="unete-punto-icon">
+                <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="#f4258c" stroke-width="1.7"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                </svg>
+              </div>
+              <div class="unete-punto-text">
+                <strong>Protocolos de Seguridad</strong>
+                <p>Monitoreo constante y rutas optimizadas para garantizar la integridad de nuestras Falcons.</p>
+              </div>
+            </div>
+            <div class="unete-punto">
+              <div class="unete-punto-icon">
+                <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="#f4258c" stroke-width="1.7"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </div>
+              <div class="unete-punto-text">
+                <strong>Comunidad y Apoyo</strong>
+                <p>Redes de apoyo internas para crecimiento personal y profesional de cada colaboradora.</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="https://wa.me/573054058984?text=Hola!%20Quiero%20ser%20una%20Falcon%20y%20unirme%20al%20equipo."
+            target="_blank" rel="noopener noreferrer" class="btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+            </svg>
+            Quiero ser una Falcon
+          </a>
+
+          <!--
+        ════════════════════════════════════════
+        FORMULARIO POSTULACIÓN — COMENTADO
+        Descomentar cuando esté listo para activar
+        ════════════════════════════════════════
+        <div class="unete-form-wrap" style="margin-top:2rem;">
+          <div class="form-row">
+            <div class="form-group"><label>Nombre Completo</label><input type="text" placeholder="Tu nombre" id="u-nombre"/></div>
+            <div class="form-group"><label>Edad</label><input type="number" placeholder="Ej: 25" id="u-edad"/></div>
+          </div>
+          <div class="form-row">
+            <div class="form-group"><label>WhatsApp</label><input type="tel" placeholder="3XX XXX XXXX" id="u-wsp"/></div>
+            <div class="form-group"><label>Ciudad</label><input type="text" placeholder="Bucaramanga..." id="u-ciudad"/></div>
+          </div>
+          <div class="form-group">
+            <label>¿Por qué quieres ser una Falcon?</label>
+            <textarea rows="3" placeholder="Cuéntanos sobre ti y tu experiencia..." id="u-msg"></textarea>
+          </div>
+          <button class="btn-primary" style="width:100%;" onclick="
+            var n=document.getElementById('u-nombre').value||'Interesada';
+            var e=document.getElementById('u-edad').value||'';
+            var c=document.getElementById('u-ciudad').value||'';
+            var m=document.getElementById('u-msg').value||'';
+            var msg='Hola! Quiero ser una Falcon%0A%0ANombre: '+encodeURIComponent(n)+'%0AEdad: '+encodeURIComponent(e)+'%0ACiudad: '+encodeURIComponent(c)+'%0A'+encodeURIComponent(m);
+            window.open('https://wa.me/573054058984?text='+msg,'_blank');
+          ">Postularme ahora</button>
+        </div>
+        -->
+        </div>
+
+        <!-- Fotos lado derecho -->
+        <div class="unete-fotos">
+          <div class="unete-foto">
+            <img src="imagenes/falconteam.jpeg" onerror="this.style.display='none'" alt="Mensajera Falcón" />
+          </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+     8. BENEFICIOS EXCLUSIVOS
+════════════════════════════════════════════ -->
+  <section class="beneficios" id="beneficios">
+    <div class="container">
+      <div class="beneficios-text">
+        <h2 class="section-title">Beneficios <span>Exclusivos</span></h2>
+        <div class="divider"></div>
+        <p>Estrategias pensadas para fidelizar a nuestros clientes y recompensar su confianza.</p>
+      </div>
+
+      <div class="beneficios-grid">
+
+        <div class="beneficio-card">
+          <div class="beneficio-icon">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="#f4258c" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+            </svg>
+          </div>
+          <p><strong>20% de descuento</strong> en el décimo servicio para clientes fieles.</p>
+        </div>
+
+        <div class="beneficio-card">
+          <div class="beneficio-icon">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="#f4258c" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="12" y1="2" x2="12" y2="7" />
+              <path d="M5 10a7 7 0 0 0 14 0" />
+              <line x1="4" y1="21" x2="20" y2="21" />
+            </svg>
+          </div>
+          <p><strong>Componente ambiental:</strong> por cada cliente nuevo, plantamos un árbol.</p>
+        </div>
+
+        <div class="beneficio-card">
+          <div class="beneficio-icon">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="#f4258c" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <polyline points="12 6 12 12 16 14" />
+            </svg>
+          </div>
+          <p><strong>Servicios en la misma ruta</strong> con descuento especial en envíos múltiples.</p>
+        </div>
+
+        <div class="beneficio-card">
+          <div class="beneficio-icon">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="#f4258c" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+              <line x1="16" y1="2" x2="16" y2="6" />
+              <line x1="8" y1="2" x2="8" y2="6" />
+              <line x1="3" y1="10" x2="21" y2="10" />
+            </svg>
+          </div>
+          <p><strong>Días especiales con bono:</strong> promociones en Amor y Amistad, Día de la Madre y más.</p>
+        </div>
+
+        <div class="beneficio-card">
+          <div class="beneficio-icon">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="#f4258c" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.99 12 19.79 19.79 0 0 1 1.93 3.37 2 2 0 0 1 3.91 1.21h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+          </div>
+          <p><strong>Marketing bidireccional:</strong> te promocionamos entre nuestra comunidad de clientes.</p>
+        </div>
+
+        <div class="beneficio-card">
+          <div class="beneficio-icon">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="#f4258c" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="5" width="20" height="14" rx="2" />
+              <line x1="2" y1="10" x2="22" y2="10" />
+            </svg>
+          </div>
+          <p><strong>Pagos contraentrega</strong> gestionados de forma segura con transferencia inmediata.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+     9. NUESTROS ALIADOS
+════════════════════════════════════════════ -->
+  <section class="aliados" id="aliados">
+    <div class="container">
+
+      <div class="aliados-text">
+        <h2 class="section-title">Ellos <span>Confían</span> en Nosotras</h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="aliados-logos">
+        <div class="logo-badge">Jarri's</div>
+        <div class="logo-badge">Sweet Break</div>
+        <div class="logo-badge">Mica</div>
+        <div class="logo-badge">Smile Detalles</div>
+        <div class="logo-badge">BITE</div>
+        <div class="logo-badge">Catador Restaurante</div>
+        <div class="logo-badge">Go Print</div>
+        <div class="logo-badge">La Velastería</div>
+        <div class="logo-badge">C Paint</div>
+      </div>
+
+      <!-- CAJA DE IMAGEN + RESEÑA -->
+      <div class="aliados-card">
+
+        <div class="aliados-img">
+          <img src="imagenes/aliados.png" alt="Marcas aliadas">
+        </div>
+
+        <div class="aliados-review">
+          <h3>¿Por qué nuestras marcas aliadas nos eligen?</h3>
+          <p>
+            Las empresas que confían en nosotras destacan nuestro compromiso,
+            calidad en cada detalle y atención personalizada. Nos enfocamos en
+            comprender las necesidades de cada cliente para ofrecer soluciones
+            creativas, eficientes y adaptadas a sus objetivos.
+          </p>
+          <p>
+            Nuestra experiencia, responsabilidad y pasión por lo que hacemos
+            nos convierten en un aliado estratégico que aporta valor real a
+            cada proyecto.
+          </p>
+        </div>
+
       </div>
 
     </div>
-  </div>
-</section>
+  </section>
 
 
-<!-- ═══════════════════════════════════════════
-     ÚNETE — SÉ UNA FALCON
+  <!-- ═══════════════════════════════════════════
+     10. CONTACTO
 ════════════════════════════════════════════ -->
-<section class="unete" id="unete">
-  <div class="container">
-    <div class="unete-text">
-      <h2 class="section-title">¿Quieres ser <span>una Falcon</span>?</h2>
-      <div class="divider"></div>
-      <p style="color:#6b4a5e; max-width:480px; margin: 0 auto;">
-        Buscamos mujeres valientes, responsables y con ganas de crecer. Únete a nuestra flota en Bucaramanga y el área metropolitana.
-      </p>
+  <section class="cotizacion" id="cotizacion">
+    <div class="container">
+      <div class="cotizacion-box">
+
+        <!-- Panel izquierdo: datos de contacto -->
+        <div class="cotizacion-left">
+          <h2>Contáctanos</h2>
+          <p>Escríbenos directamente y una de nuestras Falcons te atenderá de inmediato.</p>
+
+          <div class="contact-info">
+            <div class="contact-row">
+              <div class="icon-circle">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="5" y="2" width="14" height="20" rx="2" ry="2" />
+                  <line x1="12" y1="18" x2="12.01" y2="18" />
+                </svg>
+              </div>
+              <div><span class="label">Gerente</span><span>3054058984</span></div>
+            </div>
+            <div class="contact-row">
+              <div class="icon-circle">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.99 12 19.79 19.79 0 0 1 1.93 3.37 2 2 0 0 1 3.91 1.21h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+              </div>
+              <div><span class="label">Administrativo</span><span>3214567898</span></div>
+            </div>
+            <div class="contact-row">
+              <div class="icon-circle">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                </svg>
+              </div>
+              <div><span class="label">Instagram &amp; TikTok</span><span>@mensajeria.femenina</span></div>
+            </div>
+            <div class="contact-row">
+              <div class="icon-circle">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div><span class="label">Ubicación</span><span>Bucaramanga, Santander</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel derecho: CTA directo (formulario comentado abajo) -->
+        <div class="cotizacion-form">
+
+          <!-- CTA activo mientras el formulario está desactivado -->
+          <p style="color:#6b4a5e; font-size:0.95rem; line-height:1.75; margin-bottom:1.6rem;">
+            Escríbenos por WhatsApp con el origen, destino y tipo de servicio que necesitas.
+            Una de nuestras Falcons te confirma la tarifa de inmediato.
+          </p>
+          <a href="https://wa.me/573054058984?text=Hola%20Falc%C3%B3n!%20Quiero%20cotizar%20un%20env%C3%ADo."
+            target="_blank" rel="noopener noreferrer" class="btn-primary" style="width:100%; justify-content:center;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+            </svg>
+            Escribir por WhatsApp
+          </a>
+
+          <div style="margin-top:1.2rem; padding-top:1.2rem; border-top:1px solid #f0e0e8;">
+            <p
+              style="font-size:0.82rem; color:#9b7a8a; margin-bottom:0.8rem; font-weight:700; text-transform:uppercase; letter-spacing:0.06em;">
+              O escríbenos directamente</p>
+            <div style="display:flex; gap:0.7rem; flex-wrap:wrap;">
+              <a href="https://www.instagram.com/mensajeria.femenina" target="_blank" rel="noopener"
+                style="font-size:0.85rem; font-weight:700; color:#f4258c; display:inline-flex; align-items:center; gap:0.4rem;">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="20" rx="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                </svg>
+                @mensajeria.femenina
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
     </div>
+  </section>
 
-    <div class="unete-form-wrap">
 
-      <!--
+  <!-- ═══════════════════════════════════════════
+     11. PREGUNTAS FRECUENTES (FAQ)
+════════════════════════════════════════════ -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="faq-text">
+        <h2 class="section-title">Preguntas <span>Frecuentes</span></h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            ¿Cuánto cuesta un domicilio?
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9" />
+            </svg>
+          </div>
+          <div class="faq-answer">
+            <p>Las tarifas para 2026 inician desde <strong>$$$$</strong> para entregas programadas y
+              <strong>$$$$</strong> para domicilios express dentro del área urbana de Bucaramanga. Para Floridablanca,
+              Piedecuesta y Girón aplican tarifas adicionales según distancia. Escríbenos para una cotización exacta.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            ¿Cuánto tiempo demora una entrega?
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9" />
+            </svg>
+          </div>
+          <div class="faq-answer">
+            <p>Los domicilios express se entregan en un tiempo estimado de <strong>XX a XX minutos</strong> dentro de
+              Bucaramanga, sujeto a tráfico y disponibilidad. Las entregas programadas se coordinan en la ventana de
+              tiempo acordada.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            ¿Qué pasa si se pierde o daña el paquete?
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9" />
+            </svg>
+          </div>
+          <div class="faq-answer">
+            <p>En Falcón operamos con protocolos de trazabilidad en cada entrega. En el improbable caso de pérdida o
+              daño, activamos nuestro proceso de PQR para gestionar la compensación según los términos y condiciones del
+              servicio. Consulta nuestra política completa para conocer las coberturas.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            ¿Manejan pago contraentrega?
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9" />
+            </svg>
+          </div>
+          <div class="faq-answer">
+            <p>Sí. El servicio de <strong>pago contraentrega</strong> es uno de los más solicitados. Nos encargamos de
+              cobrar al destinatario y te transferimos el valor del pedido, descontando la tarifa del servicio. Ideal
+              para tiendas online y emprendedores.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            ¿Cómo puedo hacer seguimiento a mi pedido?
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9" />
+            </svg>
+          </div>
+          <div class="faq-answer">
+            <p>Una vez gestionado el servicio, recibirás actualizaciones por WhatsApp sobre el estado de tu entrega.
+              Para negocios con alto volumen, ofrecemos reportes periódicos y coordinación directa con nuestra área
+              administrativa.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+     12. PQR — Peticiones, Quejas y Reclamos
+════════════════════════════════════════════ -->
+  <section class="pqr" id="pqr">
+    <div class="container">
+      <div class="pqr-text">
+        <h2 class="section-title">PQR <span>— Contáctanos</span></h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="pqr-box">
+
+        <!--
       ════════════════════════════════════════
-      FORMULARIO DE POSTULACIÓN — COMENTADO
+      FORMULARIO PQR — COMENTADO
       Descomentar cuando esté listo para activar
       ════════════════════════════════════════
-
-      <div class="form-row">
-        <div class="form-group">
-          <label>Nombre Completo</label>
-          <input type="text" placeholder="Tu nombre" id="u-nombre" />
-        </div>
-        <div class="form-group">
-          <label>Edad</label>
-          <input type="number" placeholder="Ej: 25" id="u-edad" />
-        </div>
-      </div>
-      <div class="form-row">
-        <div class="form-group">
-          <label>WhatsApp</label>
-          <input type="tel" placeholder="3XX XXX XXXX" id="u-wsp" />
-        </div>
-        <div class="form-group">
-          <label>Ciudad</label>
-          <input type="text" placeholder="Bucaramanga / Floridablanca..." id="u-ciudad" />
-        </div>
+      <div class="form-group">
+        <label>Nombre Completo</label>
+        <input type="text" placeholder="Tu nombre" id="pqr-nombre"/>
       </div>
       <div class="form-group">
-        <label>¿Por qué quieres ser una Falcon?</label>
-        <textarea rows="3" placeholder="Cuéntanos un poco sobre ti y tu experiencia..." id="u-msg"></textarea>
+        <label>WhatsApp / Teléfono</label>
+        <input type="tel" placeholder="3XX XXX XXXX" id="pqr-tel"/>
+      </div>
+      <div class="form-group">
+        <label>Tipo de solicitud</label>
+        <select id="pqr-tipo">
+          <option>Petición</option>
+          <option>Queja</option>
+          <option>Reclamo</option>
+          <option>Sugerencia</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Describe tu caso</label>
+        <textarea rows="4" placeholder="Cuéntanos qué ocurrió y número de guía si aplica..." id="pqr-msg"></textarea>
       </div>
       <button class="btn-primary" onclick="
-        var n = document.getElementById('u-nombre').value || 'Interesada';
-        var e = document.getElementById('u-edad').value || '';
-        var c = document.getElementById('u-ciudad').value || '';
-        var m = document.getElementById('u-msg').value || '';
-        var msg = 'Hola! Quiero ser una Falcon%0A%0A Nombre: ' + encodeURIComponent(n) + '%0A Edad: ' + encodeURIComponent(e) + '%0A Ciudad: ' + encodeURIComponent(c) + '%0A ' + encodeURIComponent(m);
-        window.open('https://wa.me/573054058984?text=' + msg, '_blank');
-      ">
-        Postularme ahora
-      </button>
+        var n=document.getElementById('pqr-nombre').value||'Cliente';
+        var t=document.getElementById('pqr-tipo').value;
+        var m=document.getElementById('pqr-msg').value||'';
+        var msg='PQR Falcón%0ATipo: '+encodeURIComponent(t)+'%0ANombre: '+encodeURIComponent(n)+'%0ADetalle: '+encodeURIComponent(m);
+        window.open('https://wa.me/573054058984?text='+msg,'_blank');
+      ">Enviar PQR por WhatsApp</button>
       -->
 
-      <!-- CTA directo mientras el formulario está desactivado -->
-      <p style="color:#6b4a5e; margin-bottom:1.5rem; font-size:0.97rem; line-height:1.7; text-align:center;">
-        ¿Lista para volar con nosotras? Escríbenos por WhatsApp y cuéntanos sobre ti.
-      </p>
-      <a href="https://wa.me/573054058984?text=Hola!%20Quiero%20ser%20una%20Falcon%20y%20unirme%20al%20equipo."
-         target="_blank" rel="noopener noreferrer" class="btn-primary"
-         style="display:inline-flex; align-items:center; gap:0.6rem; text-decoration:none;">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
-        </svg>
-        Postularme por WhatsApp
-      </a>
-    </div>
-  </div>
-</section>
-
-
-<!-- ═══════════════════════════════════════════
-     MEDIOS DE PAGO
-════════════════════════════════════════════ -->
-<section class="pagos">
-  <div class="container">
-    <h3>Aceptamos todos los medios de pago</h3>
-    <div class="pagos-items">
-
-      <div class="pago-badge">
-        <div class="pago-circle text-badge" style="background:#8b2fc9; color:#fff;">Nequi</div>
-        <span>Transferencia</span>
-      </div>
-
-      <div class="pago-badge">
-        <div class="pago-circle text-badge" style="background:#003da5; color:#fff;">PSE</div>
-        <span>Débito</span>
-      </div>
-
-      <div class="pago-badge">
-        <div class="pago-circle text-badge" style="background:#e31837; color:#fff;">Daviplata</div>
-        <span>Billetera</span>
-      </div>
-
-      <div class="pago-badge">
-        <div class="pago-circle">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1a0a10" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2" y="5" width="20" height="14" rx="2"/>
-            <line x1="2" y1="10" x2="22" y2="10"/>
+        <!-- CTA directo mientras el formulario está desactivado -->
+        <p>¿Tienes una petición, queja o reclamo?</p>
+        <p style="font-size:0.95rem; color:#6b4a5e; line-height:1.75; margin-bottom:1.5rem;">
+          Por ahora puedes enviarnos tu PQR directamente por WhatsApp. Incluye tu nombre,
+          número de guía (si aplica) y descripción del caso. Te respondemos en menos de 24 horas.
+        </p>
+        <a href="https://wa.me/573054058984?text=Hola!%20Quiero%20radicar%20una%20PQR." target="_blank"
+          rel="noopener noreferrer" class="btn-primary" style="width:100%; justify-content:center;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
           </svg>
-        </div>
-        <span>Tarjeta</span>
+          Enviar PQR por WhatsApp
+        </a>
       </div>
-
-      <div class="pago-badge">
-        <div class="pago-circle">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1a0a10" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <line x1="12" y1="1" x2="12" y2="23"/>
-            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
-          </svg>
-        </div>
-        <span>Efectivo</span>
-      </div>
-
     </div>
-  </div>
-</section>
+  </section>
 
-
-<!-- ═══════════════════════════════════════════
-     FOOTER
+  <!-- ═══════════════════════════════════════════
+     FOOTER — Contacto + Redes
 ════════════════════════════════════════════ -->
-<footer>
-  <div class="container">
-    <div class="footer-grid">
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
 
-      <div class="footer-brand">
-        <img src="imagenes/imagenfalcon.jpeg" onerror="this.style.display='none'" alt="Logo Falcón" />
-        <h3>Falcón <span>Mensajería</span></h3>
-        <p>La primera red de mensajería femenina en Bucaramanga.<br/>Entregamos valor en cada kilómetro recorrido.</p>
-
-        <div class="social-icons" style="margin-top:1.5rem;">
-
-          <a class="social-btn instagram"
-             href="https://www.instagram.com/mensajeria.femenina"
-             target="_blank" rel="noopener noreferrer"
-             aria-label="Instagram de Falcón Mensajería">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
-              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
-              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
-            </svg>
-          </a>
-
-          <a class="social-btn tiktok"
-             href="https://www.tiktok.com/@mensajeria.femenina"
-             target="_blank" rel="noopener noreferrer"
-             aria-label="TikTok de Falcón Mensajería">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V9.05a8.16 8.16 0 004.77 1.52V7.12a4.85 4.85 0 01-1-.43z"/>
-            </svg>
-          </a>
-
-          <a class="social-btn whatsapp"
-             href="https://wa.me/573054058984"
-             target="_blank" rel="noopener noreferrer"
-             aria-label="WhatsApp de Falcón Mensajería">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
-            </svg>
-          </a>
-
+        <!-- Marca -->
+        <div class="footer-brand">
+          <img src="imagenes/imagenfalcon.jpeg" onerror="this.style.display='none'" alt="Logo Falcón" />
+          <h3>Falcón <span>Mensajería</span></h3>
+          <p>La primera red de mensajería femenina en Bucaramanga.<br />Entregamos valor en cada kilómetro recorrido.
+          </p>
+          <div class="social-icons">
+            <a class="social-btn instagram" href="https://www.instagram.com/mensajeria.femenina" target="_blank"
+              rel="noopener noreferrer" aria-label="Instagram">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+            </a>
+            <a class="social-btn tiktok" href="https://www.tiktok.com/@mensajeria.femenina" target="_blank"
+              rel="noopener noreferrer" aria-label="TikTok">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V9.05a8.16 8.16 0 004.77 1.52V7.12a4.85 4.85 0 01-1-.43z" />
+              </svg>
+            </a>
+            <a class="social-btn whatsapp" href="https://wa.me/573054058984" target="_blank" rel="noopener noreferrer"
+              aria-label="WhatsApp">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg>
+            </a>
+          </div>
         </div>
+
+        <!-- Contacto -->
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <ul>
+            <li>Bucaramanga, Santander</li>
+            <li><strong>Gerente:</strong> 3054058984</li>
+            <li><strong>Admin:</strong> 3214567898</li>
+            <li>Lun–Sáb: 6:00 AM – 6:00 PM</li>
+            <li>Dom–Festivos: 8:00 AM – 12:00 PM</li>
+          </ul>
+        </div>
+
+        <!-- Redes -->
+        <div class="footer-col">
+          <h4>Redes Sociales</h4>
+          <ul>
+            <li><a href="https://www.instagram.com/mensajeria.femenina" target="_blank" rel="noopener">Instagram ·
+                @mensajeria.femenina</a></li>
+            <li><a href="https://www.tiktok.com/@mensajeria.femenina" target="_blank" rel="noopener">TikTok ·
+                @mensajeria.femenina</a></li>
+            <li><a href="https://wa.me/573054058984" target="_blank" rel="noopener">WhatsApp · 3054058984</a></li>
+          </ul>
+        </div>
+
       </div>
 
-      <div class="footer-col">
-        <h4>Contacto</h4>
-        <ul>
-          <li>Bucaramanga, Santander</li>
-          <li><strong>Gerente:</strong> 3054058984</li>
-          <li><strong>Admin:</strong> 3214567898</li>
-          <li>Lun–Sáb: 6:00 AM – 6:00 PM</li>
-          <li>Dom–Festivos: 8:00 AM – 12:00 PM</li>
-        </ul>
+      <div class="footer-bottom">
+        <p>© 2025 Falcón Mensajería Femenina. Todos los derechos reservados. Bucaramanga, Colombia.</p>
       </div>
-
-      <div class="footer-col">
-        <h4>Redes Sociales</h4>
-        <ul>
-          <li><a href="https://www.instagram.com/mensajeria.femenina" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.55);">Instagram · @mensajeria.femenina</a></li>
-          <li><a href="https://www.tiktok.com/@mensajeria.femenina" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.55);">TikTok · @mensajeria.femenina</a></li>
-          <li><a href="https://wa.me/573054058984" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.55);">WhatsApp · 3054058984</a></li>
-        </ul>
-      </div>
-
     </div>
+  </footer>
 
-    <div class="footer-bottom">
-      <p>© 2025 Falcón Mensajería Femenina. Todos los derechos reservados. Bucaramanga, Colombia.</p>
-    </div>
+
+  <!-- ═══════════════════════════════════════════
+     13. POLÍTICA DE TRATAMIENTO DE DATOS
+     (debajo del footer, antes del cierre body)
+════════════════════════════════════════════ -->
+  <div class="politica" id="politica-datos">
+    <p>
+      Al adquirir nuestros servicios, el cliente autoriza el uso y tratamiento de sus datos personales
+      conforme a la Ley 1581 de 2012 y el Decreto 1377 de 2013 de Colombia.
+      Falcón Mensajería Femenina es responsable del tratamiento de la información suministrada
+      y la utilizará exclusivamente para la prestación del servicio contratado.
+    </p>
+    <p>
+      <a href="#politica-datos">Consultar política completa de tratamiento de datos</a>
   </div>
-</footer>
 
 
-<!-- ═══════════════════════════════════════════
+  <!-- ═══════════════════════════════════════════
      BOTONES FLOTANTES
 ════════════════════════════════════════════ -->
-<div class="fab-stack">
+  <div class="fab-stack">
+    <a class="fab fab-whatsapp" href="https://wa.me/573054058984" target="_blank" rel="noopener noreferrer"
+      aria-label="WhatsApp" title="WhatsApp">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+      </svg>
+    </a>
+    <a class="fab fab-instagram" href="https://www.instagram.com/mensajeria.femenina" target="_blank"
+      rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+        stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+      </svg>
+    </a>
+  </div>
 
-  <a class="fab fab-whatsapp"
-     href="https://wa.me/573054058984"
-     target="_blank" rel="noopener noreferrer"
-     aria-label="Escribir por WhatsApp" title="WhatsApp">
-    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
-      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
-    </svg>
-  </a>
 
-  <a class="fab fab-instagram"
-     href="https://www.instagram.com/mensajeria.femenina"
-     target="_blank" rel="noopener noreferrer"
-     aria-label="Ver Instagram de Falcón" title="Instagram">
-    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
-      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
-      <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
-    </svg>
-  </a>
-
-</div>
+  <!-- ═══════════════════════════════════════════
+     JAVASCRIPT — FAQ accordion
+════════════════════════════════════════════ -->
+  <script>
+    function toggleFaq(btn) {
+      var item = btn.parentElement;
+      var isOpen = item.classList.contains('open');
+      // Cierra todos
+      document.querySelectorAll('.faq-item.open').forEach(function (el) {
+        el.classList.remove('open');
+      });
+      // Abre el clickeado si estaba cerrado
+      if (!isOpen) item.classList.add('open');
+    }
+  </script>
 
 </body>
+
 </html>
